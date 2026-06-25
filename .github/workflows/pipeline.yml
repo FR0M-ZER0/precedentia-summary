@@ -2,7 +2,7 @@ name: CI/CD Unificado - Precedentia Summary
 
 on:
   push:
-    branches: [ "main", "hml", "dev" ]
+    branches: [ "main", "hml", "dev", "openai" ]
 
 jobs:
   build-and-deploy:
